@@ -2,7 +2,7 @@
   "updateTime": "2026-12-22",
   "sp500": {
     "price": 7378.44,
-    "changePercent": 0.4,
+    "changePercent": 0.82,
     "score": 4.6,
     "pe": 22.28,
     "peType": "PE-TTM",
@@ -11,7 +11,7 @@
   },
   "nasdaq100": {
     "price": 27865.04,
-    "changePercent": -0.12,
+    "changePercent": 1.22,
     "score": 3.4,
     "pe": 25.437,
     "peType": "PE-TTM",
@@ -20,7 +20,7 @@
   },
   "vix": {
     "price": 15.68,
-    "changePercent": -7.76
+    "changePercent": -9.63
   },
   "us_etfs": [
     {

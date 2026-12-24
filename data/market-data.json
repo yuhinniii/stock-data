@@ -1,34 +1,34 @@
 {
   "updateTime": "2026-12-23",
   "sp500": {
-    "price": 7429.43,
-    "changePercent": 0.69,
+    "price": 7430.93,
+    "changePercent": 0.71,
     "score": 4.7,
-    "pe": 22.441,
+    "pe": 22.455,
     "peType": "PE-TTM",
     "peSource": "SPY ETF",
-    "vix": 15.02
+    "vix": 14.82
   },
   "nasdaq100": {
-    "price": 28064.03,
-    "changePercent": 0.71,
-    "score": 3.5,
-    "pe": 25.622,
+    "price": 28003.51,
+    "changePercent": 0.5,
+    "score": 3.4,
+    "pe": 25.572,
     "peType": "PE-TTM",
     "peSource": "QQQ ETF",
-    "vix": 15.02
+    "vix": 14.82
   },
   "vix": {
-    "price": 15.02,
-    "changePercent": -4.21
+    "price": 14.82,
+    "changePercent": -5.48
   },
   "us_etfs": [
     {
       "ticker": "SPY",
       "name": "SPY",
       "fullName": "SPDR 标普500 ETF",
-      "price": 739.73,
-      "changePercent": 0.72,
+      "price": 740.23,
+      "changePercent": 0.79,
       "premium": 0.0,
       "type": "sp500"
     },
@@ -36,8 +36,8 @@
       "ticker": "VOO",
       "name": "VOO",
       "fullName": "Vanguard 标普500 ETF",
-      "price": 680.11,
-      "changePercent": 0.7,
+      "price": 680.68,
+      "changePercent": 0.78,
       "premium": 0.0,
       "type": "sp500"
     },
@@ -45,8 +45,8 @@
       "ticker": "IVV",
       "name": "IVV",
       "fullName": "iShares 标普500 ETF",
-      "price": 742.49,
-      "changePercent": 0.72,
+      "price": 742.88,
+      "changePercent": 0.78,
       "premium": 0.0,
       "type": "sp500"
     },
@@ -54,8 +54,8 @@
       "ticker": "QQQ",
       "name": "QQQ",
       "fullName": "Invesco 纳指100 ETF",
-      "price": 682.17,
-      "changePercent": 0.72,
+      "price": 680.84,
+      "changePercent": 0.53,
       "premium": 0.0,
       "type": "nasdaq"
     },
@@ -63,8 +63,8 @@
       "ticker": "QQQM",
       "name": "QQQM",
       "fullName": "Invesco 纳指100迷你 ETF",
-      "price": 280.9,
-      "changePercent": 0.72,
+      "price": 280.38,
+      "changePercent": 0.53,
       "premium": 0.0,
       "type": "nasdaq"
     }

@@ -7,7 +7,7 @@
     "pe": 22.455,
     "peType": "PE-TTM",
     "peSource": "SPY ETF",
-    "vix": 14.82
+    "vix": 17.03
   },
   "nasdaq100": {
     "price": 28003.51,
@@ -16,11 +16,11 @@
     "pe": 25.572,
     "peType": "PE-TTM",
     "peSource": "QQQ ETF",
-    "vix": 14.82
+    "vix": 17.03
   },
   "vix": {
-    "price": 14.82,
-    "changePercent": -5.48
+    "price": 17.03,
+    "changePercent": 14.91
   },
   "us_etfs": [
     {
